@@ -1,0 +1,6 @@
+{
+  "appId": "com.tilawa.reels",
+  "appName": "Tilawa Reels",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
